@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Viper RP — Serwer roleplay GTA 6</title>
+<meta name="description" content="Viper RP — serwer roleplay na GTA 6. Neon, słońce i twoja historia. Start już wkrótce.">
+<meta name="theme-color" content="#14052b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Viper RP — Serwer roleplay GTA 6">
+<meta property="og:description" content="Neon, palmy i twoja historia. Otwarcie miasta już wkrótce.">
+<meta property="og:locale" content="pl_PL">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;900&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;600&family=Neonderthaw&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo" aria-label="Viper RP">
+    <span class="neon">Viper</span><span class="nav__rp">RP</span>
+  </a>
+  <nav class="nav__links" aria-label="Główna nawigacja">
+    <a href="#miasto">Miasto</a>
+    <a href="#zycie">Życie</a>
+    <a href="#dolacz">Jak dołączyć</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a href="#discord" class="btn btn--small">Discord</a>
+</header>
+
+<main id="top">
+  <section class="hero" id="hero">
+    <div class="sky" data-depth="0.02">
+      <div class="stars" id="stars"></div>
+    </div>
+    <div class="sun" data-depth="0.05"></div>
+    <svg class="skyline" id="skyline" data-depth="0.09" viewBox="0 0 1600 220" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div class="traffic" id="traffic" aria-hidden="true"></div>
+    <div class="sea">
+      <div class="sea__glow"></div>
+      <div class="sea__lines"></div>
+    </div>
+    <svg class="palm palm--left" data-depth="0.22" viewBox="0 0 400 700" aria-hidden="true"></svg>
+    <svg class="palm palm--left2" data-depth="0.14" viewBox="0 0 400 700" aria-hidden="true"></svg>
+    <svg class="palm palm--right" data-depth="0.26" viewBox="0 0 400 700" aria-hidden="true"></svg>
+    <div class="hero__shade"></div>
+
+    <div class="hero__content">
+      <p class="eyebrow reveal-load" style="--d:.2s"><span class="dot"></span> Serwer roleplay · GTA&nbsp;6 · PL</p>
+      <h1 class="logo reveal-load" style="--d:.45s">
+        <span class="logo__neon" id="logo-neon">Viper</span>
+        <span class="logo__sub">Roleplay</span>
+      </h1>
+      <p class="hero__lede reveal-load" style="--d:.7s">Słońce zachodzi nad zatoką. Neon budzi się do życia. Twoja historia zaczyna się za&nbsp;moment.</p>
+
+      <div class="countdown reveal-load" style="--d:.9s" id="countdown" data-launch="2027-03-26T20:00:00+01:00" role="timer" aria-live="off">
+        <div class="cd__unit"><span class="cd__num" data-unit="d">000</span><span class="cd__label">dni</span></div>
+        <span class="cd__sep">:</span>
+        <div class="cd__unit"><span class="cd__num" data-unit="h">00</span><span class="cd__label">godzin</span></div>
+        <span class="cd__sep">:</span>
+        <div class="cd__unit"><span class="cd__num" data-unit="m">00</span><span class="cd__label">minut</span></div>
+        <span class="cd__sep">:</span>
+        <div class="cd__unit"><span class="cd__num" data-unit="s">00</span><span class="cd__label">sekund</span></div>
+      </div>
+      <p class="launch-date reveal-load" style="--d:1.05s">Otwarcie miasta · <time id="launch-date"></time></p>
+
+      <div class="hero__cta reveal-load" style="--d:1.2s">
+        <a href="#discord" class="btn btn--primary">Wbijaj na Discorda <span class="arr" aria-hidden="true">→</span></a>
+        <a href="#dolacz" class="btn btn--ghost">Złóż podanie</a>
+      </div>
+    </div>
+
+  </section>
+
+  <div class="ribbons" aria-hidden="true">
+    <div class="ribbon ribbon--pink"><div class="ribbon__track" data-text="Whitelist wkrótce ✦ Ekonomia oparta na graczach ✦ Frakcje ✦ Gangi ✦ Biznesy ✦ Nieruchomości ✦ Wyścigi ✦ "></div></div>
+    <div class="ribbon ribbon--cyan"><div class="ribbon__track ribbon__track--rev" data-text="Neon ✦ Palmy ✦ Ocean Drive ✦ Nocne życie ✦ Serious RP ✦ Zero FailRP ✦ "></div></div>
+  </div>
+
+  <section class="postcard" id="miasto">
+    <div class="postcard__inner">
+      <p class="tag reveal">Pozdrowienia z</p>
+      <h2 class="postcard__title reveal">
+        <span class="pc-line">Vice</span>
+        <span class="pc-line pc-line--fill">City</span>
+      </h2>
+      <div class="postcard__cols">
+        <p class="reveal">Miasto, które nigdy nie śpi, tylko udaje, że odpoczywa. Między wieżowcami Art&nbsp;Deco, bagnami i autostradą wzdłuż wybrzeża czeka miejsce dla każdego: dla gliniarza, dilera, właściciela klubu i&nbsp;dziewczyny z&nbsp;wypożyczalni skuterów.</p>
+        <p class="reveal">Viper RP to serwer budowany od zera pod nową generację. Bez kopiowania starych skryptów, bez przepisów na pół strony — z&nbsp;systemami, które pozwalają opowiadać historie, a&nbsp;nie odhaczać questy.</p>
+      </div>
+      <figure class="polaroid reveal" aria-hidden="true">
+        <div class="polaroid__img">
+          <div class="pl-sun"></div>
+          <div class="pl-sea"></div>
+          <svg class="pl-palm palm" viewBox="0 0 400 700"></svg>
+          <svg class="pl-palm pl-palm--2 palm" viewBox="0 0 400 700"></svg>
+        </div>
+        <figcaption class="hand">Ocean Drive, 19:47</figcaption>
+      </figure>
+      <div class="stamp reveal" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><text><textPath href="#circ">VIPER ROLEPLAY · EST. 2027 · VICE CITY · </textPath></text></svg>
+        <span class="stamp__core">VRP</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="life" id="zycie">
+    <header class="section-head">
+      <p class="tag tag--neon reveal">01 — Twoje życie</p>
+      <h2 class="h2 reveal">Kim zostaniesz <em>po zmroku?</em></h2>
+    </header>
+    <ol class="roles" id="roles">
+      <li class="role reveal" data-art="sirens" style="--c1:#ff2e88;--c2:#5b8dff">
+        <span class="role__no">01</span>
+        <h3 class="role__title">Służby</h3>
+        <div class="role__body"><span class="role__tag">Policja · EMS · Straż przybrzeżna</span><p>Prawdziwe procedury, raporty i&nbsp;pościgi przez mosty o&nbsp;świcie.</p></div>
+      </li>
+      <li class="role reveal" data-art="beam" style="--c1:#2ff3e0;--c2:#18c8d8">
+        <span class="role__no">02</span>
+        <h3 class="role__title">Półświatek</h3>
+        <div class="role__body"><span class="role__tag">Gangi · Kartele · Przemyt</span><p>Terytoria, które trzeba utrzymać — nie tylko zająć. Łodzie wypływają po&nbsp;północy.</p></div>
+      </li>
+      <li class="role reveal" data-art="cash" style="--c1:#ffd36e;--c2:#ff9a3d">
+        <span class="role__no">03</span>
+        <h3 class="role__title">Biznes</h3>
+        <div class="role__body"><span class="role__tag">Kluby · Warsztaty · Salony aut</span><p>Gospodarka napędzana przez graczy, nie przez NPC. Każdy dolar ma właściciela.</p></div>
+      </li>
+      <li class="role reveal" data-art="deco" style="--c1:#ff6b5b;--c2:#ff2e88">
+        <span class="role__no">04</span>
+        <h3 class="role__title">Nieruchomości</h3>
+        <div class="role__body"><span class="role__tag">Kupno · Wynajem · Flip</span><p>Od kawalerki nad pralnią po willę z&nbsp;własną przystanią.</p></div>
+      </li>
+      <li class="role reveal" data-art="club" style="--c1:#b05bff;--c2:#2ff3e0">
+        <span class="role__no">05</span>
+        <h3 class="role__title">Nocne życie</h3>
+        <div class="role__body"><span class="role__tag">Dachy · Wyścigi · Kasyna</span><p>Miasto po zmroku to osobna gra. Wejście tylko z&nbsp;polecenia.</p></div>
+      </li>
+      <li class="role reveal" data-art="wave" style="--c1:#ff9a3d;--c2:#ff2e88">
+        <span class="role__no">06</span>
+        <h3 class="role__title">Media</h3>
+        <div class="role__body"><span class="role__tag">Radio · Gazeta · Influencerzy</span><p>Każda afera może trafić na pierwszą stronę. Pytanie, czy&nbsp;twoja.</p></div>
+      </li>
+      <li class="role-preview" id="role-preview" aria-hidden="true"><div class="rp-art"></div></li>
+    </ol>
+  </section>
+
+  <section class="join" id="dolacz">
+    <header class="section-head">
+      <p class="tag tag--neon reveal">02 — Wjazd do miasta</p>
+      <h2 class="h2 reveal">Bilet w&nbsp;jedną stronę <em>do&nbsp;raju.</em></h2>
+    </header>
+
+    <article class="pass reveal" aria-label="Jak dołączyć">
+      <div class="pass__main">
+        <header class="pass__head">
+          <span class="pass__brand">Viper Air</span>
+          <span class="pass__kind">Karta pokładowa · Boarding pass</span>
+        </header>
+        <div class="pass__route">
+          <div class="pass__city"><span class="pass__code">TWJ</span><span class="pass__name">Twoja kanapa</span></div>
+          <div class="pass__plane" aria-hidden="true">
+            <svg viewBox="0 0 120 24"><path d="M0 12h46" stroke-dasharray="3 5"/><path d="M74 12h46" stroke-dasharray="3 5"/><path class="pl" d="M74 12c0 1.1-1.4 1.7-3 1.7h-9.6l-6.2 6.9h-3.1l3.1-6.9h-5l-2.4 2.9h-2.1l1.5-4.6-1.5-4.6h2.1l2.4 2.9h5l-3.1-6.9h3.1l6.2 6.9H71c1.6 0 3 .6 3 1.7z"/></svg>
+          </div>
+          <div class="pass__city pass__city--to"><span class="pass__code">VCY</span><span class="pass__name">Vice City</span></div>
+        </div>
+        <dl class="pass__meta">
+          <div><dt>Pasażer</dt><dd>Ty</dd></div>
+          <div><dt>Lot</dt><dd>VRP 001</dd></div>
+          <div><dt>Wylot</dt><dd data-launch-short>—</dd></div>
+          <div><dt>Klasa</dt><dd>Whitelist</dd></div>
+        </dl>
+        <ol class="pass__steps">
+          <li><span>01</span><h3>Discord</h3><p>Dołącz, przeczytaj regulamin, poznaj ludzi.</p></li>
+          <li><span>02</span><h3>Podanie</h3><p>Opowiedz o&nbsp;postaci. Ma być prawdziwa, nie&nbsp;idealna.</p></li>
+          <li><span>03</span><h3>Rozmowa</h3><p>Kwadrans z&nbsp;administracją. Klimat, nie wiedza z&nbsp;wiki.</p></li>
+          <li><span>04</span><h3>Lądowanie</h3><p>Lotnisko, walizka, 500&nbsp;$ w&nbsp;kieszeni. Reszta zależy od&nbsp;ciebie.</p></li>
+        </ol>
+      </div>
+      <aside class="pass__stub">
+        <span class="pass__label">Boarding za</span>
+        <span class="pass__cd" data-cd-days>—</span>
+        <span class="pass__cd-unit">dni</span>
+        <dl class="pass__meta pass__meta--stub">
+          <div><dt>Bramka</dt><dd>Discord</dd></div>
+          <div><dt>Miejsce</dt><dd>1A</dd></div>
+        </dl>
+        <div class="barcode" aria-hidden="true"></div>
+        <a href="#discord" class="btn btn--ink">Odpraw się <span class="arr" aria-hidden="true">→</span></a>
+      </aside>
+    </article>
+  </section>
+
+  <section class="faq" id="faq">
+    <header class="section-head faq__head">
+      <p class="tag tag--neon reveal">03 — Pytania</p>
+      <h2 class="h2 reveal">Zanim <em>zapytasz.</em></h2>
+    </header>
+    <div class="faq__list">
+      <details class="reveal"><summary>Kiedy startujecie?</summary><p>Odliczanie na górze strony nie kłamie. Dokładną godzinę otwarcia ogłosimy też na Discordzie.</p></details>
+      <details class="reveal"><summary>Czy serwer będzie whitelistowany?</summary><p>Tak. Chcemy miasta, w&nbsp;którym każdy gra na serio — dlatego wjazd odbywa się przez podanie i&nbsp;krótką rozmowę.</p></details>
+      <details class="reveal"><summary>Na jakiej platformie działa serwer?</summary><p>Na platformie multiplayer GTA&nbsp;6 dostępnej na PC. Szczegóły techniczne podamy, gdy tylko zostaną potwierdzone.</p></details>
+      <details class="reveal"><summary>Czy mogę dołączyć do ekipy?</summary><p>Szukamy developerów, mapperów, grafików i&nbsp;administracji. Napisz na Discordzie na kanale rekrutacji.</p></details>
+    </div>
+  </section>
+
+  <section class="finale" id="discord">
+    <div class="finale__sun" aria-hidden="true"></div><div class="finale__sea" aria-hidden="true"></div>
+    <p class="tag reveal">Do zobaczenia</p>
+    <h2 class="finale__title reveal"><span class="neon">na plaży</span></h2>
+    <div class="mini-cd reveal" id="mini-cd"></div>
+    <a href="#discord" class="btn btn--primary btn--xl reveal">Dołącz na Discordzie <span class="arr" aria-hidden="true">→</span></a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__big" aria-hidden="true">VIPER</div>
+  <div class="footer__row">
+    <span>© <span id="year"></span> Viper RP</span>
+    <span>Viper RP jest projektem fanowskim i nie jest powiązany z Rockstar Games ani Take-Two Interactive.</span>
+  </div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+  </defs>
+</svg>
+
+<script src="main.js" defer></script>
+</body>
+</html>
